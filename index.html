@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>وَفَاء — يومي بهدوء</title>
+<style>
+:root{--bg:#fbf6f3;--c:#fff;--t:#3b2f35;--m:#8a7a80;--p:#b5577a;--p2:#f4dce6;--g:#b98c3e;--ok:#4f9a75;--b:#eadfe2}
+[data-th=d]{--bg:#17131a;--c:#241d29;--t:#f1e8ee;--m:#a898a1;--p:#e08aae;--p2:#3d2634;--g:#e2c27d;--ok:#7bc4a0;--b:#352c3a}
+*{box-sizing:border-box;margin:0}
+body{font-family:Tahoma,"Segoe UI",sans-serif;background:var(--bg);color:var(--t);padding-bottom:84px;line-height:1.6}
+.w{max-width:640px;margin:auto;padding:12px}
+.hd{text-align:center;padding:14px 8px 6px;position:relative}
+.orn{color:var(--g);letter-spacing:8px;font-size:14px}
+.nm{font-size:44px;font-weight:700;background:linear-gradient(90deg,var(--p),var(--g),var(--p));-webkit-background-clip:text;background-clip:text;color:transparent;line-height:1.3}
+.nm:before{content:"﴿ ";color:var(--g);-webkit-text-fill-color:var(--g)}.nm:after{content:" ﴾";color:var(--g);-webkit-text-fill-color:var(--g)}
+.sub{color:var(--m);font-size:14px}
+.tb{position:absolute;top:8px;left:4px;display:flex;gap:6px}
+.card{background:var(--c);border:1px solid var(--b);border-radius:18px;padding:14px;margin:10px 0;box-shadow:0 2px 10px #0000000a}
+h2{font-size:16px;margin-bottom:8px;color:var(--p)}
+button,.btn-lbl{font-family:inherit;font-size:15px;border:0;border-radius:12px;padding:10px 14px;background:var(--p2);color:var(--t);cursor:pointer;min-height:44px;display:inline-flex;align-items:center;justify-content:center;text-align:center}
+button.pr{background:var(--p);color:#fff}button.sm{padding:6px 10px;min-height:34px;font-size:13px}
+button.on{background:var(--p);color:#fff}
+.ic{background:var(--c);border:1px solid var(--b);width:44px;padding:0}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.row>*{flex:1;min-width:90px}
+.row.nowrap>*{min-width:0}
+.cd{font-size:34px;text-align:center;font-weight:700;direction:ltr;color:var(--g)}
+.nx{text-align:center;color:var(--m)}
+.pc{min-width:54px;padding:8px 4px;font-size:13px;text-align:center;flex-direction:column}
+.pc small{display:block;color:var(--m);direction:ltr;font-size:11px}.pc.on small{color:#fff}
+.strip{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px}.strip button{flex:0 0 auto;font-size:14px}
+.bar{height:14px;background:var(--p2);border-radius:9px;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--p),var(--g));transition:width .4s}
+.h{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--b)}.h:last-child{border:0}
+.h .x{flex:1}.h b{font-weight:600}.h.d b{text-decoration:line-through;color:var(--m)}
+.ck{width:34px;height:34px;border-radius:50%;border:2px solid var(--p);background:none;padding:0;min-height:34px;color:#fff;font-size:18px}.d .ck{background:var(--ok);border-color:var(--ok)}
+.tg{font-size:11px;background:var(--p2);border-radius:8px;padding:1px 7px;color:var(--m);margin-inline-end:4px}
+input,select,textarea{font-family:inherit;font-size:16px;width:100%;padding:10px;border:1px solid var(--b);border-radius:10px;background:var(--bg);color:var(--t);margin:4px 0}
+nav{position:fixed;bottom:0;right:0;left:0;background:var(--c);border-top:1px solid var(--b);display:flex;z-index:5}
+nav button{flex:1;border-radius:0;background:none;font-size:12px;padding:8px 2px;flex-direction:column}nav button.on{color:var(--p);background:var(--p2)}
+nav span{display:block;font-size:20px}
+.mo{position:fixed;inset:0;background:#0009;display:flex;align-items:flex-start;justify-content:center;padding:16px;z-index:9;overflow:auto}
+.mo>div{background:var(--c);border-radius:20px;padding:18px;max-width:520px;width:100%;margin-top:4vh}
+.ay{font-size:26px;text-align:center;line-height:2.1;color:var(--g);font-family:"Amiri","Traditional Arabic",serif;margin:8px 0}
+.ref{text-align:center;color:var(--m);font-size:13px}
+.ws{display:flex;gap:6px;align-items:flex-end;height:90px;margin-top:6px}.ws div{flex:1;text-align:center;font-size:11px;color:var(--m)}.ws i{display:block;background:var(--p);border-radius:6px 6px 0 0;margin-bottom:3px;min-height:3px}
+.toast{position:fixed;bottom:96px;left:50%;transform:translateX(-50%);background:var(--t);color:var(--bg);padding:10px 18px;border-radius:20px;z-index:20;font-size:14px}
+footer{text-align:center;color:var(--m);font-size:13px;padding:18px 0 6px}
+.sl{background:var(--p2);border-radius:12px;padding:8px 12px;font-size:14px;text-align:center}
+</style>
+</head>
+<body>
+<div class="w" id="app"></div>
+<nav id="nav"></nav>
+<script>
+const $=s=>document.querySelector(s),K='wafaa_v1';
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const DN=['السبت','الأحد','الإثنين','الثلاثاء','الأربعاء','الخميس','الجمعة'];
+const PN={Fajr:'الفجر',Dhuhr:'الظهر',Asr:'العصر',Maghrib:'المغرب',Isha:'العشاء'};
+const CITIES={'القاهرة':'Cairo','الإسكندرية':'Alexandria','الجيزة':'Giza','دمياط':'Damietta','المنصورة':'Mansoura','طنطا':'Tanta','بورسعيد':'Port Said','السويس':'Suez','الأقصر':'Luxor','أسوان':'Aswan'};
+const dIdx=d=>(d.getDay()+1)%7,z=n=>String(n).padStart(2,'0');
+const ds=d=>d.getFullYear()+'-'+z(d.getMonth()+1)+'-'+z(d.getDate());
+const uid=()=>Math.random().toString(36).slice(2,9);
+const TODAY=()=>new Date();
+const dateOf=i=>{const t=TODAY();t.setDate(t.getDate()-(dIdx(t)-i));return t};
+const V=[
+['أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ','الرعد ٢٨','بذكر الله تسكن القلوب وتهدأ. اجعلي أذكارك استراحة قصيرة بين المرضى.'],
+['فَإِنَّ مَعَ الْعُسْرِ يُسْرًا','الشرح ٥','مع كل ضيق فرج قريب. تذكّري هذا في أثقل ساعات النبطشية.'],
+['وَمَن يَتَوَكَّلْ عَلَى اللَّهِ فَهُوَ حَسْبُهُ','الطلاق ٣','من اعتمد على الله كفاه. اتقني عملك وسلّمي النتائج له.'],
+['لَا يُكَلِّفُ اللَّهُ نَفْسًا إِلَّا وُسْعَهَا','البقرة ٢٨٦','الله لا يحمّلك فوق طاقتك. اليوم يكفيك فيه ما استطعتِ.'],
+['وَقُل رَّبِّ زِدْنِي عِلْمًا','طه ١١٤','دعاء بالزيادة في العلم. كل بحث تقرئينه عبادة في طريق الإتقان.'],
+['وَإِذَا مَرِضْتُ فَهُوَ يَشْفِينِ','الشعراء ٨٠','الشفاء بيد الله والطبيب سبب. ابذلي الأسباب بإتقان وارجي الشفاء منه.'],
+['فَاذْكُرُونِي أَذْكُرْكُمْ','البقرة ١٥٢','اذكري الله يذكرك. لحظة ذكر بين الحالات تجدد سكينتك.'],
+['وَلَسَوْفَ يُعْطِيكَ رَبُّكَ فَتَرْضَىٰ','الضحى ٥','وعد بعطاء يُرضي القلب. تعبك اليوم لا يضيع.'],
+['إِنَّ اللَّهَ مَعَ الصَّابِرِينَ','البقرة ١٥٣','معية الله للصابرين. اصبري على الزحام وهو معك.'],
+['وَرَحْمَتِي وَسِعَتْ كُلَّ شَيْءٍ','الأعراف ١٥٦','رحمة الله تسع كل شيء. كوني رحيمة بمرضاكِ وبنفسك.'],
+['حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ','آل عمران ١٧٣','كلمة تُقال عند الشدة فتطمئن القلب. ردّديها قبل القرار الصعب.'],
+['وَاسْتَعِينُوا بِالصَّبْرِ وَالصَّلَاةِ','البقرة ٤٥','الصلاة والصبر عونان على الشدائد. صلاتك استراحة روح في يوم مزدحم.'],
+['إِنَّ اللَّهَ يُحِبُّ الْمُحْسِنِينَ','البقرة ١٩٥','الإحسان هو الإتقان مع الرحمة. هذا مقام الطبيبة الحقيقي.'],
+['وَمَن يُؤْمِن بِاللَّهِ يَهْدِ قَلْبَهُ','التغابن ١١','الإيمان يهدي القلب عند المصائب. اطلبي الهداية في كل قرار.'],
+['فَاصْبِرْ صَبْرًا جَمِيلًا','المعارج ٥','صبر بلا شكوى وبهدوء. خذي نفسًا عميقًا وأكملي.'],
+['وَلَا تَهِنُوا وَلَا تَحْزَنُوا','آل عمران ١٣٩','لا تضعفي ولا تحزني. التعب لا يقلل من قيمتك.'],
+['رَبِّ اشْرَحْ لِي صَدْرِي','طه ٢٥','دعاء موسى عليه السلام لانشراح الصدر. ردديه قبل أي موقف صعب.'],
+['وَأَحْسِن كَمَا أَحْسَنَ اللَّهُ إِلَيْكَ','القصص ٧٧','أحسني للناس كما أحسن الله إليك. ابتسامتك دواء.'],
+['إِنَّ رَبِّي قَرِيبٌ مُّجِيبٌ','هود ٦١','ربي قريب يجيب الدعاء. ادعي في أي لحظة، حتى في ممر المستشفى.'],
+['وَهُوَ مَعَكُمْ أَيْنَ مَا كُنتُمْ','الحديد ٤','الله معك في كل مكان. أنتِ لستِ وحدك في الليل الطويل.'],
+['وَعَسَىٰ أَن تَكْرَهُوا شَيْئًا وَهُوَ خَيْرٌ لَّكُمْ','البقرة ٢١٦','قد يكون في المكروه خير خفي. ثقي بتدبير الله.'],
+['فَاللَّهُ خَيْرٌ حَافِظًا وَهُوَ أَرْحَمُ الرَّاحِمِينَ','يوسف ٦٤','الله خير حافظ. اتركي ما يخيفك في حفظه.'],
+['وَقُولُوا لِلنَّاسِ حُسْنًا','البقرة ٨٣','الكلمة الطيبة صدقة. بها تهدّئين مريضًا خائفًا.'],
+['إِنَّ اللَّهَ لَا يُضِيعُ أَجْرَ الْمُحْسِنِينَ','التوبة ١٢٠','لا يضيع أجر المحسنين. كل جهد خفي محفوظ.'],
+['وَلَا تَيْأَسُوا مِن رَّوْحِ اللَّهِ','يوسف ٨٧','لا تيأسي من فرج الله. حتى الحالة الصعبة فيها أمل.'],
+['وَأَن لَّيْسَ لِلْإِنسَانِ إِلَّا مَا سَعَىٰ','النجم ٣٩','للإنسان ما سعى. خطوة اليوم الصغيرة تبني إتقان الغد.'],
+['رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً','البقرة ٢٠١','دعاء جامع للخير. اطلبي التوفيق في عملك وبيتك.'],
+['وَاللَّهُ يُحِبُّ الصَّابِرِينَ','آل عمران ١٤٦','الله يحب الصابرين. صبرك على التعب محبوب عنده.'],
+['وَأَقِمِ الصَّلَاةَ لِذِكْرِي','طه ١٤','الصلاة لذكر الله. هي موعدك اليومي مع السكينة.'],
+['سَلَامٌ قَوْلًا مِّن رَّبٍّ رَّحِيمٍ','يس ٥٨','سلام من رب رحيم. ابدئي يومك بسلام داخلي.'],
+['رَبِّ إِنِّي لِمَا أَنزَلْتَ إِلَيَّ مِنْ خَيْرٍ فَقِيرٌ','القصص ٢٤','دعاء المحتاج لفضل الله. اطلبي منه ما تحتاجينه اليوم.']
+];
+const EN={calm:['😌','هادية','يومك هادئ، استمتعي بإنجاز العادات بلطف.'],busy:['😅','مشغولة','ركزي على الأساسيات فقط وخذي بريك قصير.'],tired:['😴','مرهقة','خففي عن نفسك: وضع الشغل التقيل، ماء وسناك، وراحة.'],active:['🤩','نشيطة','فرصة حلوة لعادة اختيارية أو تمرين خفيف.']};
+const REC=['اشربي كوب ماء','وجبة خفيفة','ارتاحي أو نامي'];
+function init(){
+ const H=[['أذكار الصباح والمساء',10,'ديني','أساسية','Fajr'],['ورد القرآن',15,'ديني','اختيارية',''],['قراءة بحث طبي',25,'مهني/طبي','أساسية',''],['مراجعة معلومة طبية',15,'مهني/طبي','اختيارية',''],['تمرين أو استطالة',20,'صحة وعناية','اختيارية',''],['قراءة كتاب',20,'صحة وعناية','اختيارية',''],['عناية بالبشرة',5,'صحة وعناية','أساسية',''],['تجهيز للنوم',10,'صحة وعناية','أساسية','Isha']].map(a=>({id:uid(),n:a[0],min:a[1],cat:a[2],pri:a[3],pr:a[4]}));
+ return{habits:H,week:Array.from({length:7},()=>H.map(h=>h.id)),days:{},rewards:[{id:uid(),n:'قهوة مميزة ☕',c:30},{id:uid(),n:'حلقة مسلسل أو فيلم 🎬',c:50},{id:uid(),n:'سناك أو حلى مفضل 🍫',c:40},{id:uid(),n:'جلسة عناية في البيت 🧴',c:60},{id:uid(),n:'ساعة راحة بدون موبايل الشغل 📵',c:45}],notes:[],favs:[],th:'l',city:'Cairo',pts:0,spent:0,lastV:'',timer:null,pt:null,mute:false};
+}
+function load(){try{const x=JSON.parse(localStorage.getItem(K));if(x&&Array.isArray(x.habits)&&Array.isArray(x.week)){x.days=x.days||{};x.rewards=x.rewards||[];x.notes=x.notes||[];x.favs=x.favs||[];return x}}catch(e){}return init()}
+let S=load(),tab='home',sel=dIdx(TODAY()),lastDate=ds(TODAY());
+const save=()=>localStorage.setItem(K,JSON.stringify(S));
+const gd=k=>S.days[k]||(S.days[k]={done:[],pr:[],water:0,snack:0,energy:'',add:[],hide:[],heavy:0,post:0,rec:[],pct:0});
+const H=id=>S.habits.find(h=>h.id==id);
+function vis(i,k){const D=gd(k),b=S.week[i]||[];let l=b.filter(x=>!D.hide.includes(x)).concat(D.add.filter(x=>!b.includes(x))).map(H).filter(Boolean);if(D.heavy)l=l.filter(h=>h.pri==='أساسية');return l}
+function calc(i,k){
+ const D=gd(k),L=vis(i,k),ids=L.map(h=>h.id);
+ const recTot=D.post?REC.length:0;
+ const recDn=D.post?(D.rec||[]).filter(idx=>idx>=0&&idx<REC.length).length:0;
+ const tot=L.length+5+recTot;
+ const dn=D.done.filter(x=>ids.includes(x)).length+D.pr.length+recDn;
+ D.pct=tot>0?Math.round(dn/tot*100):0;
+ return{L,D,tot,dn,pct:D.pct};
+}
+function toast(m){const e=document.createElement('div');e.className='toast';e.textContent=m;document.body.appendChild(e);setTimeout(()=>e.remove(),2200)}
+function streak(){
+ let n=0;
+ const todayStr=ds(TODAY());
+ for(let k=0;k<400;k++){
+  const d=TODAY();d.setDate(d.getDate()-k);
+  const key=ds(d),x=S.days[key];
+  const pct=x?calc(dIdx(d),key).pct:0;
+  if(pct>=50)n++;
+  else if(key!==todayStr)break;
+ }
+ return n;
+}
+/* ---------- actions ---------- */
+function tgH(id){
+ const h=H(id);if(!h)return;
+ const k=ds(dateOf(sel)),D=gd(k),p=h.pri==='أساسية'?15:10;
+ const j=D.done.indexOf(id);
+ if(j<0){D.done.push(id);S.pts+=p}else{D.done.splice(j,1);S.pts=Math.max(0,S.pts-p)}
+ calc(sel,k);save();R();
+}
+function tgP(n){const k=ds(dateOf(sel)),D=gd(k),j=D.pr.indexOf(n);if(j<0){D.pr.push(n);S.pts+=10}else{D.pr.splice(j,1);S.pts=Math.max(0,S.pts-10)}calc(sel,k);save();R()}
+function addC(f){const D=gd(ds(dateOf(sel)));D[f]++;save();R()}
+function minC(f){const D=gd(ds(dateOf(sel)));D[f]=Math.max(0,D[f]-1);save();R()}
+function setE(e){gd(ds(dateOf(sel))).energy=e;save();R()}
+function tgM(f){
+ const k=ds(dateOf(sel)),D=gd(k);
+ D[f]=D[f]?0:1;
+ if(f==='heavy'&&D.heavy)toast('تم تخفيف اليوم. الأساسيات فقط، وسلسلتك محفوظة 💗');
+ calc(sel,k);save();R();
+}
+function tgR(i){
+ const k=ds(dateOf(sel)),D=gd(k);
+ D.rec=D.rec||[];
+ const j=D.rec.indexOf(i);
+ if(j<0){D.rec.push(i);S.pts+=5}else{D.rec.splice(j,1);S.pts=Math.max(0,S.pts-5)}
+ calc(sel,k);save();R();
+}
+function setTab(t){tab=t;R();scrollTo(0,0)}
+function setTh(){S.th=S.th==='d'?'l':'d';save();R()}
+/* modal */
+function M(h){let m=$('#mo');if(!m){m=document.createElement('div');m.id='mo';m.className='mo';document.body.appendChild(m);m.onclick=e=>{if(e.target===m)X()}}m.innerHTML='<div>'+h+'</div>'}
+function X(){const m=$('#mo');if(m)m.remove()}
+function verse(){const t=TODAY(),n=Math.floor((t-new Date(t.getFullYear(),0,0))/864e5),i=n%V.length,v=V[i],f=S.favs.includes(i);
+ M(`<div class="orn" style="text-align:center">✦ آية اليوم ✦</div><div class="ay">﴿ ${v[0]} ﴾</div><div class="ref">${v[1]}</div><p style="margin:12px 0;text-align:center">${v[2]}</p><div class="row"><button class="pr" onclick="X()">ابدئي يومك</button><button onclick="fav(${i})">${f?'★ في المفضلة':'☆ احفظيها في المفضلة'}</button></div>`);S.lastV=ds(t);save()}
+function fav(i){const j=S.favs.indexOf(i);j<0?S.favs.push(i):S.favs.splice(j,1);save();verse()}
+/* prayer times */
+async function getPT(force){const k=ds(TODAY()),key=S.city;if(!force&&S.pt&&S.pt.date===k&&S.pt.key===key){return}
+ try{let u;if(key==='gps'&&S.xy)u=`https://api.aladhan.com/v1/timings?latitude=${S.xy[0]}&longitude=${S.xy[1]}&method=5`;else u=`https://api.aladhan.com/v1/timingsByCity?city=${encodeURIComponent(key==='gps'?'Cairo':key)}&country=Egypt&method=5`;
+ const r=await fetch(u),j=await r.json(),t=j.data.timings;S.pt={date:k,key,t:{Fajr:t.Fajr,Sunrise:t.Sunrise,Dhuhr:t.Dhuhr,Asr:t.Asr,Maghrib:t.Maghrib,Isha:t.Isha}};save();R()}catch(e){if(!S.pt)toast('تعذّر جلب المواقيت، تأكدي من الإنترنت')}}
+function gps(){if(!navigator.geolocation)return toast('الموقع غير مدعوم');navigator.geolocation.getCurrentPosition(p=>{S.xy=[p.coords.latitude,p.coords.longitude];S.city='gps';S.pt=null;save();getPT(true)},()=>toast('لم نستطع تحديد موقعك'))}
+function setCity(v){S.city=v;S.pt=null;save();getPT(true)}
+const tm=s=>{const[a,b]=s.slice(0,5).split(':');const d=TODAY();d.setHours(+a,+b,0,0);return d};
+function nextP(){if(!S.pt||!S.pt.t)return null;const n=TODAY();for(const k of Object.keys(PN)){const d=tm(S.pt.t[k]);if(d>n)return[k,d]}const d=tm(S.pt.t.Fajr);d.setDate(d.getDate()+1);return['Fajr',d]}
+/* timer */
+let ctx;function beep(){if(S.mute)return;try{ctx=ctx||new(window.AudioContext||window.webkitAudioContext)();[523,659,784].forEach((f,i)=>{const o=ctx.createOscillator(),g=ctx.createGain();o.frequency.value=f;o.connect(g);g.connect(ctx.destination);const t=ctx.currentTime+i*.5;g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(.15,t+.1);g.gain.exponentialRampToValueAtTime(.0001,t+.8);o.start(t);o.stop(t+.9)})}catch(e){}}
+function st(min,l){try{ctx=ctx||new(window.AudioContext||window.webkitAudioContext)();ctx.resume()}catch(e){}S.timer={end:Date.now()+min*6e4,label:l,total:min*6e4};save();R()}
+function stH(id){const h=H(id);if(h)st(h.min,h.n)}
+function stopT(){S.timer=null;save();R()}
+function tick(){
+ const n=new Date(),curStr=ds(n);
+ if(curStr!==lastDate){lastDate=curStr;sel=dIdx(n);getPT(true);if(S.lastV!==curStr)verse();R();return}
+ const c=$('#cd'),nx=$('#nx'),t=$('#tm');
+ if(c){const p=nextP();if(p){const s=Math.max(0,Math.floor((p[1]-n)/1e3));c.textContent=`${z(Math.floor(s/3600))}:${z(Math.floor(s%3600/60))}:${z(s%60)}`;nx.textContent='الصلاة القادمة: '+PN[p[0]]}else{c.textContent='--:--:--';nx.textContent='جارٍ جلب المواقيت…'}}
+ if(S.timer){const r=S.timer.end-Date.now();if(r<=0){beep();toast('انتهى الوقت 🌿 '+S.timer.label);S.timer=null;save();R();return}if(t){const s=Math.ceil(r/1e3);t.textContent=`${z(Math.floor(s/60))}:${z(s%60)}`}}
+}
+setInterval(tick,500);document.addEventListener('visibilitychange',tick);
+/* schedule modals */
+function sched(today){const k=ds(dateOf(sel)),D=gd(k),b=S.week[sel];
+ const on=h=>today?(b.includes(h.id)&&!D.hide.includes(h.id))||D.add.includes(h.id):b.includes(h.id);
+ M(`<h2>${today?'تعديل لليوم ده بس':'جدول يوم '+DN[sel]+' الثابت'}</h2><p class="sub">${today?'التغيير هنا لتاريخ اليوم فقط ولا يمس الجدول الثابت.':'التغيير هنا يتكرر كل '+DN[sel]+'.'}</p>${S.habits.map(h=>`<label class="h"><input type="checkbox" style="width:22px" id="s_${h.id}" ${on(h)?'checked':''}><span class="x">${esc(h.n)}</span></label>`).join('')}<div class="row" style="margin-top:12px"><button class="pr" onclick="saveS(${today})">حفظ</button><button onclick="X()">إلغاء</button></div>`)}
+function saveS(today){const k=ds(dateOf(sel)),D=gd(k),b=S.week[sel];
+ S.habits.forEach(h=>{const el=$('#s_'+h.id);if(!el)return;const c=el.checked;if(today){D.add=D.add.filter(x=>x!==h.id);D.hide=D.hide.filter(x=>x!==h.id);if(c&&!b.includes(h.id))D.add.push(h.id);if(!c&&b.includes(h.id))D.hide.push(h.id)}else{S.week[sel]=S.week[sel].filter(x=>x!==h.id);if(c)S.week[sel].push(h.id)}});calc(sel,k);save();X();R()}
+function copyM(){M(`<h2>انسخي جدول ${DN[sel]} إلى:</h2><div class="row">${DN.map((n,i)=>i===sel?'':`<button onclick="cp(${i})">${n}</button>`).join('')}</div><button style="margin-top:10px;width:100%" onclick="X()">إلغاء</button>`)}
+function cp(i){S.week[i]=[...S.week[sel]];save();X();toast('تم النسخ إلى '+DN[i]+' ✨')}
+/* habits CRUD */
+function hm(id){const h=id?H(id):{n:'',min:10,cat:'ديني',pri:'أساسية',pr:''};
+ M(`<h2>${id?'تعديل العادة':'عادة جديدة'}</h2><input id="hn" placeholder="اسم العادة" value="${esc(h.n)}"><input id="hmn" type="number" min="1" value="${h.min}" placeholder="المدة بالدقائق"><select id="hc">${['ديني','مهني/طبي','صحة وعناية'].map(c=>`<option ${c===h.cat?'selected':''}>${c}</option>`).join('')}</select><select id="hp">${['أساسية','اختيارية'].map(c=>`<option ${c===h.pri?'selected':''}>${c}</option>`).join('')}</select><select id="hr"><option value="">بدون ربط بصلاة</option>${Object.keys(PN).map(k=>`<option value="${k}" ${k===h.pr?'selected':''}>مع صلاة ${PN[k]}</option>`).join('')}</select><div class="row" style="margin-top:10px"><button class="pr" onclick="hs('${id||''}')">حفظ</button><button onclick="X()">إلغاء</button></div>`)}
+function hs(id){const n=$('#hn').value.trim();if(!n)return toast('اكتبي اسم العادة');const o={n,min:Math.max(1,+$('#hmn').value||1),cat:$('#hc').value,pri:$('#hp').value,pr:$('#hr').value};if(id&&H(id))Object.assign(H(id),o);else{o.id=uid();S.habits.push(o);S.week.forEach(w=>w.push(o.id))}save();X();R()}
+function hd(id){if(!confirm('حذف هذه العادة نهائيًا؟'))return;S.habits=S.habits.filter(h=>h.id!==id);S.week=S.week.map(w=>w.filter(x=>x!==id));Object.values(S.days).forEach(d=>{d.done=(d.done||[]).filter(x=>x!==id);d.add=(d.add||[]).filter(x=>x!==id);d.hide=(d.hide||[]).filter(x=>x!==id)});save();R()}
+/* rewards & notes */
+function rm(){M(`<h2>مكافأة جديدة</h2><input id="rn" placeholder="اسم المكافأة"><input id="rc" type="number" min="1" placeholder="التكلفة بالنقاط" value="30"><div class="row"><button class="pr" onclick="rs()">حفظ</button><button onclick="X()">إلغاء</button></div>`)}
+function rs(){const n=$('#rn').value.trim();if(!n)return toast('اكتبي اسم المكافأة');S.rewards.push({id:uid(),n,c:Math.max(1,+$('#rc').value||1)});save();X();R()}
+function rd(id){if(!confirm('حذف المكافأة؟'))return;S.rewards=S.rewards.filter(r=>r.id!==id);save();R()}
+function rx(id){const r=S.rewards.find(r=>r.id===id);if(!r)return;const b=S.pts-S.spent;if(b<r.c)return toast(`ينقصك ${r.c-b} نقطة، قربتِ 💪`);S.spent+=r.c;save();R();toast('بالهنا والشفا! استمتعي بـ '+r.n)}
+function an(){const t=$('#nt').value.trim();if(!t)return;S.notes.unshift({id:uid(),t,k:$('#nk').value,d:0});save();R()}
+function tn(id){const n=S.notes.find(x=>x.id===id);if(!n)return;n.d=n.d?0:1;save();R()}
+function dn(id){if(!confirm('حذف الملاحظة؟'))return;S.notes=S.notes.filter(x=>x.id!==id);save();R()}
+/* backup */
+function ex(){const b=new Blob([JSON.stringify(S,null,2)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='wafaa-backup-'+ds(TODAY())+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
+function im(e){const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{try{const x=JSON.parse(r.result);if(!x||!Array.isArray(x.habits)||!Array.isArray(x.week))throw 0;x.days=x.days||{};x.rewards=x.rewards||[];x.notes=x.notes||[];x.favs=x.favs||[];S=x;save();R();toast('تم الاستيراد ✅')}catch(_){toast('الملف غير صالح')}e.target.value=''};r.readAsText(f)}
+function rst(){if(!confirm('إعادة ضبط بيانات اليوم فقط؟'))return;const k=ds(TODAY());delete S.days[k];save();R()}
+/* views */
+function Home(){const k=ds(dateOf(sel)),{L,D,dn,tot,pct}=calc(sel,k),isT=sel===dIdx(TODAY()),pt=S.pt&&S.pt.t,hr=TODAY().getHours(),e=EN[D.energy];
+ return `<div class="hd"><div class="tb"><button class="ic" onclick="verse()" title="آية اليوم">📖</button><button class="ic" onclick="setTh()">${S.th==='d'?'☀️':'🌙'}</button></div><div class="orn">❁ ✦ ❁</div><h1 class="nm">وَفَاء</h1><div class="sub">أهلاً بكِ يا دكتورة وفاء 🌸 · 🔥 ${streak()} يوم التزام · ⭐ ${S.pts-S.spent} نقطة</div></div>
+${hr>=23||hr<4?'<div class="sl">🌙 الوقت متأخر، نومك أهم دواء. خذي قسطًا من الراحة.</div>':''}
+<div class="card"><div class="nx" id="nx"></div><div class="cd" id="cd">--:--:--</div>
+<div class="row nowrap" style="margin-top:8px">${Object.keys(PN).map(n=>`<button class="pc ${D.pr.includes(n)?'on':''}" onclick="tgP('${n}')">${PN[n]}<small>${pt?S.pt.t[n].slice(0,5):'--:--'}</small></button>`).join('')}</div></div>
+<div class="strip">${DN.map((n,i)=>`<button class="${i===sel?'on':''}" onclick="sel=${i};R()">${n}${i===dIdx(TODAY())?' •':''}</button>`).join('')}</div>
+<div class="card"><h2>إنجاز ${isT?'اليوم':DN[sel]}: ${pct}%</h2><div class="bar"><i style="width:${pct}%"></i></div><div class="sub" style="margin-top:4px">${dn} من ${tot} (عادات + صلوات${D.post?' + استشفاء':''})</div>
+<div class="row" style="margin-top:10px"><button class="${D.heavy?'on':''}" onclick="tgM('heavy')">🩺 يوم شغل تقيل / نبطشية</button><button class="${D.post?'on':''}" onclick="tgM('post')">🌙 ما بعد النبطشية</button></div>
+<div class="row" style="margin-top:8px"><button class="sm" onclick="sched(1)">✏️ تعديل لليوم ده بس</button><button class="sm" onclick="sched(0)">🗓️ جدول ${DN[sel]}</button><button class="sm" onclick="copyM()">📋 انسخي الجدول</button></div></div>
+${D.post?`<div class="card"><h2>🌙 استشفاء بعد النبطشية</h2>${REC.map((r,i)=>`<div class="h ${(D.rec||[]).includes(i)?'d':''}"><button class="ck" onclick="tgR(${i})">${(D.rec||[]).includes(i)?'✓':''}</button><div class="x"><b>${r}</b></div></div>`).join('')}</div>`:''}
+<div class="card"><h2>عاداتك ${D.heavy?'(الأساسية فقط)':''}</h2>${L.length?L.map(h=>`<div class="h ${D.done.includes(h.id)?'d':''}"><button class="ck" onclick="tgH('${h.id}')">${D.done.includes(h.id)?'✓':''}</button><div class="x"><b>${esc(h.n)}</b><div><span class="tg">${h.cat}</span><span class="tg">${h.pri}</span><span class="tg">${h.min} د</span>${h.pr?`<span class="tg">مع ${PN[h.pr]}</span>`:''}</div></div><button class="sm" onclick="stH('${h.id}')">▶</button></div>`).join(''):'<p class="sub">لا عادات لهذا اليوم. أضيفي من «تعديل».</p>'}</div>
+<div class="card"><h2>⏱️ مؤقت التركيز والاستشفاء</h2>${S.timer?`<div class="cd" id="tm">--:--</div><div class="nx">${esc(S.timer.label)}</div><button style="width:100%;margin-top:8px" onclick="stopT()">إيقاف</button>`:`<p class="sub" style="margin-bottom:8px">بريك بدون موبايل:</p><div class="row nowrap">${[5,10,15].map(m=>`<button onclick="st(${m},'بريك بدون موبايل')">${m} دقائق</button>`).join('')}</div><div class="row" style="margin-top:8px"><input id="fm" type="number" min="1" placeholder="جلسة حرة بالدقائق" style="margin:0"><button class="pr" onclick="st(Math.max(1,+$('#fm').value||25),'جلسة حرة')">ابدئي</button></div>`}<p class="sub" style="margin-top:6px">يستمر العدّ حتى لو أُغلقت الشاشة.</p></div>
+<div class="card"><h2>طاقتك اليوم</h2><div class="row">${Object.keys(EN).map(x=>`<button class="${D.energy===x?'on':''}" onclick="setE('${x}')">${EN[x][0]} ${EN[x][1]}</button>`).join('')}</div>${e?`<p style="margin-top:8px">${e[2]}</p>`:''}</div>
+<div class="card"><h2>💧 ماء وسناك</h2><div class="row"><div class="row nowrap"><button class="sm" onclick="minC('water')">−</button><b style="text-align:center">💧 ${D.water} كوب</b><button class="sm pr" onclick="addC('water')">+</button></div><div class="row nowrap"><button class="sm" onclick="minC('snack')">−</button><b style="text-align:center">🍎 ${D.snack} سناك</b><button class="sm pr" onclick="addC('snack')">+</button></div></div></div>`}
+function Habits(){return `<div class="hd"><h1 class="nm" style="font-size:30px">عاداتي</h1></div><div class="card"><button class="pr" style="width:100%" onclick="hm()">+ عادة جديدة</button>${S.habits.map(h=>`<div class="h"><div class="x"><b>${esc(h.n)}</b><div><span class="tg">${h.cat}</span><span class="tg">${h.pri}</span><span class="tg">${h.min} د</span>${h.pr?`<span class="tg">مع ${PN[h.pr]}</span>`:''}</div></div><button class="sm" onclick="hm('${h.id}')">تعديل</button><button class="sm" onclick="hd('${h.id}')">🗑️</button></div>`).join('')}</div>`}
+function Notes(){const b=S.pts-S.spent;return `<div class="hd"><h1 class="nm" style="font-size:30px">مكافآتي ومذكرتي</h1></div>
+<div class="card"><h2>⭐ رصيدك: ${b} نقطة</h2>${S.rewards.map(r=>`<div class="h"><div class="x"><b>${esc(r.n)}</b><div class="sub">${r.c} نقطة</div></div><button class="sm ${b>=r.c?'pr':''}" onclick="rx('${r.id}')">استبدلي</button><button class="sm" onclick="rd('${r.id}')">🗑️</button></div>`).join('')}<button style="width:100%;margin-top:8px" onclick="rm()">+ مكافأة جديدة</button></div>
+<div class="card"><h2>📝 مذكرة سريعة</h2><textarea id="nt" rows="2" placeholder="مهمة عابرة أو معلومة طبية لفتت نظرك…"></textarea><div class="row"><select id="nk"><option value="task">مهمة</option><option value="med">نقطة طبية 🩺</option></select><button class="pr" onclick="an()">إضافة</button></div>${S.notes.map(n=>`<div class="h ${n.d?'d':''}"><button class="ck" onclick="tn('${n.id}')">${n.d?'✓':''}</button><div class="x"><b>${n.k==='med'?'🩺 ':''}${esc(n.t)}</b></div><button class="sm" onclick="dn('${n.id}')">🗑️</button></div>`).join('')}</div>`}
+function Stats(){const bars=DN.map((n,i)=>{const k=ds(dateOf(i)),c=S.days[k]?calc(i,k).pct:0;return[n,c]}),avg=Math.round(bars.reduce((a,b)=>a+b[1],0)/7),td=calc(dIdx(TODAY()),ds(TODAY()));
+ return `<div class="hd"><h1 class="nm" style="font-size:30px">إحصائياتي</h1></div><div class="card"><h2>اليوم: ${td.pct}%</h2><div class="bar"><i style="width:${td.pct}%"></i></div></div>
+<div class="card"><h2>التزام الأسبوع: ${avg}% · 🔥 ${streak()} يوم</h2><div class="ws">${bars.map(b=>`<div><i style="height:${b[1]*.7}px"></i>${b[0].slice(0,3)}<br>${b[1]}%</div>`).join('')}</div></div>
+${S.favs.length?`<div class="card"><h2>★ آياتي المفضلة</h2>${S.favs.map(i=>V[i]?`<div class="ay" style="font-size:20px">﴿ ${V[i][0]} ﴾<div class="ref">${V[i][1]}</div></div>`:'').join('')}</div>`:''}
+<div class="card"><h2>⚙️ الإعدادات</h2><select onchange="setCity(this.value)">${Object.entries(CITIES).map(([a,b])=>`<option value="${b}" ${S.city===b?'selected':''}>${a}</option>`).join('')}${S.city==='gps'?'<option selected value="gps">موقعي الحالي</option>':''}</select>
+<div class="row"><button onclick="gps()">📍 حددي موقعي</button><button onclick="getPT(true)">🔄 تحديث المواقيت</button></div>
+<div class="row" style="margin-top:8px"><button onclick="S.mute=!S.mute;save();R()">${S.mute?'🔇 التنبيه الصوتي متوقف':'🔔 التنبيه الصوتي يعمل'}</button><button onclick="beep()">🎵 تجربة</button></div>
+<div class="row" style="margin-top:8px"><button onclick="ex()">⬇️ تصدير JSON</button><label class="btn-lbl" for="impFile">⬆️ استيراد</label><input id="impFile" type="file" accept=".json" hidden onchange="im(event)"></div>
+<button style="width:100%;margin-top:8px" onclick="rst()">إعادة ضبط بيانات اليوم</button></div>`}
+function R(){document.documentElement.dataset.th=S.th;$('#app').innerHTML=({home:Home,habits:Habits,notes:Notes,stats:Stats})[tab]()+'<footer>تصميم وتطوير: علي هاني العجيري</footer>';
+ $('#nav').innerHTML=[['home','🏠','اليوم'],['habits','🌿','عاداتي'],['notes','🎁','مكافآت ومذكرة'],['stats','📊','إحصاء']].map(a=>`<button class="${tab===a[0]?'on':''}" onclick="setTab('${a[0]}')"><span>${a[1]}</span>${a[2]}</button>`).join('');tick()}
+R();getPT();if(S.lastV!==ds(TODAY()))verse();
+if(S.timer&&S.timer.end<=Date.now()){S.timer=null;save();R()}
+</script>
+</body>
+</html>
